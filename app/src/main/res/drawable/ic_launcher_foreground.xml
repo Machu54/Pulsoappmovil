@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Stylized 'P' body with brand gradient -->
+    <path
+        android:pathData="M38,76 L38,36 C38,28 44,24 54,24 C64,24 72,30 72,40 C72,50 64,56 54,56 L38,56"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="38"
+                android:startY="24"
+                android:endX="72"
+                android:endY="76"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#2D6E73" />
+                <item android:offset="0.5" android:color="#4A9C9C" />
+                <item android:offset="1.0" android:color="#A9D8A0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Heartbeat ECG line through the center -->
+    <path
+        android:pathData="M24,54 L40,54 L45,42 L51,68 L57,32 L63,60 L67,54 L84,54"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="24"
+                android:startY="54"
+                android:endX="84"
+                android:endY="54"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#2D6E73" />
+                <item android:offset="0.5" android:color="#4A9C9C" />
+                <item android:offset="1.0" android:color="#A9D8A0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

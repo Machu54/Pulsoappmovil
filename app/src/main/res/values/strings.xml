@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">Pulso: Salud y Bienestar</string>
+    <string name="nav_home">Inicio</string>
+    <string name="nav_emergency">Emergencia</string>
+    <string name="nav_health">Salud</string>
+    <string name="nav_medications">Medicinas</string>
+    <string name="nav_config">Ajustes</string>
+
+    <string name="home_title">Pulso</string>
+    <string name="home_subtitle">Cuidado de adultos mayores • Galaxy Watch 6</string>
+    <string name="emergency_banner_title">Alerta de Emergencia</string>
+    <string name="emergency_banner_subtitle">Toca para acciones rápidas</string>
+    <string name="quick_access_title">Accesos Rápidos</string>
+    <string name="health_history_title">Historial de Salud</string>
+    <string name="health_history_subtitle">Pasos, sueño y SpO₂</string>
+    <string name="medications_management_title">Gestión de Medicamentos</string>
+    <string name="medications_management_subtitle">Recordatorios y calendario semanal</string>
+    <string name="alert_config_title">Configuración de Alertas</string>
+    <string name="alert_config_subtitle">Umbrales, contactos y notificaciones</string>
+    <string name="heart_rate_title">Frecuencia Cardíaca Real</string>
+    <string name="smartwatch_battery">Batería del Smartwatch</string>
+    <string name="upcoming_medications">Próximos Medicamentos</string>
+    <string name="configure_reminders">Configurar Recordatorios</string>
+    <string name="mark_taken">Marcar</string>
+    <string name="registered">Registrada</string>
+
+    <string name="emergency_center">Centro de Emergencia</string>
+    <string name="active_emergency_state">¡ESTADO DE EMERGENCIA ACTIVO!</string>
+    <string name="active_emergency_subtitle">Monitoreo continuo activado</string>
+    <string name="view_emergency_details">VER EMERGENCIA / Información del Paciente</string>
+    <string name="immediate_aux_actions">Acciones de Auxilio Inmediato (1 Toque)</string>
+    <string name="send_whatsapp_gps">Enviar Alerta por WhatsApp</string>
+    <string name="call_911">Llamada al 911</string>
+    <string name="emergency_note">Nota: Todas las llamadas, alertas por WhatsApp con ubicación y eventos de emergencia quedan registrados automáticamente en el historial del sistema Pulso.</string>
+
+    <string name="medications_screen_title">Medicamentos</string>
+    <string name="medications_screen_subtitle">Gestión de recordatorios y tomas</string>
+    <string name="today_schedule">Hoy - Viernes 6 de Marzo</string>
+    <string name="morning_period">MAÑANA</string>
+    <string name="afternoon_period">TARDE</string>
+    <string name="night_period">NOCHE</string>
+    <string name="all_medications">Todos los medicamentos</string>
+    <string name="new_medication">Nuevo</string>
+    <string name="save_medication">Guardar Medicamento</string>
+    <string name="cancel">Cancelar</string>
+
+    <string name="health_title">Historial de Salud</string>
+    <string name="health_subtitle">Seguimiento de actividad y bienestar con Galaxy Watch 6</string>
+    <string name="steps_card_title">PASOS</string>
+    <string name="goal_achieved">Meta alcanzada</string>
+    <string name="sleep_quality_title">CALIDAD DE SUEÑO</string>
+    <string name="blood_oxygen_title">OXÍGENO EN SANGRE (SpO₂)</string>
+    <string name="recent_readings">LECTURAS RECIENTES</string>
+
+    <string name="config_title">Configuración de Alertas</string>
+    <string name="config_subtitle">Umbrales, contactos y notificaciones</string>
+    <string name="hr_thresholds">Umbrales de Frecuencia Cardíaca</string>
+    <string name="spo2_threshold">Umbral de Oxígeno en Sangre (SpO₂)</string>
+    <string name="emergency_contacts">Contactos de Emergencia</string>
+    <string name="alerts_notifications">Alertas y Notificaciones</string>
+    <string name="night_silence_mode">Modo Silencio Nocturno</string>
+    <string name="config_summary">Resumen de Configuración</string>
+    <string name="save_config">Guardar Configuración</string>
+</resources>
